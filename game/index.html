@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Golden Apex</title>
+  <style>
+    :root { color-scheme: dark; background: #100f18; }
+    body { margin: 0; height: 100dvh; display: grid; place-items: center; overflow: hidden; }
+    canvas { display: block; width: min(100vw, 177.777778dvh); height: auto; touch-action: none; background: #211d29; }
+    html.capture { cursor: none; user-select: none; }
+    #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <canvas id="game" width="1280" height="720" aria-label="Golden Apex circuit racer" aria-describedby="status"></canvas>
+  <p id="status" role="status" aria-live="polite">Choose a car and a circuit, then press Enter to race.</p>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
